@@ -31,7 +31,7 @@ Step-by-step guide: https://tapelog-journal.github.io/tapelog/guides/how-to-calc
 One trading-stats lesson a week, free: **[subscribe to The TapeLog](https://thetapelog.beehiiv.com/subscribe?utm_source=free_repo&utm_medium=referral&utm_campaign=owned)**
 
 ## Full version
-[TapeLog Trading Journal ($24 one-time)](https://tapelog.gumroad.com/l/ewaacf?utm_source=free_repo&utm_medium=referral&utm_campaign=owned) adds one-paste DAS Trader Pro / Robinhood import, R-multiples, max drawdown, equity curve, P&L by setup/hour/weekday/ticker, a PDT counter, and a Notion version. Website: https://tapelog-journal.github.io/tapelog/
+[TapeLog Trading Journal ($19 one-time)](https://tapelog.gumroad.com/l/ewaacf?utm_source=free_repo&utm_medium=referral&utm_campaign=owned) adds one-paste DAS Trader Pro / Robinhood import, R-multiples, max drawdown, equity curve, P&L by setup/hour/weekday/ticker, a PDT counter, and a Notion version. Website: https://tapelog-journal.github.io/tapelog/
 
 ## Disclaimer
 Educational record-keeping tool, not financial advice. Sample data is fictional. Not affiliated with DAS Inc. or Robinhood Markets, Inc.
